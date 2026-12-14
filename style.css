@@ -1,0 +1,257 @@
+/* Genel */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #334155;
+    background-color: #f0f4f5;
+}
+
+/* Başlık */
+header {
+    background: linear-gradient(135deg, #0f766e, #0e7490);
+    color: white;
+    text-align: center;
+    padding: 25px 20px 18px 20px;
+}
+
+header h1 {
+    margin: 0px 0px 12px 0px;
+    font-size: 34px;
+    letter-spacing: 1px;
+}
+
+header ul {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+header li {
+    display: inline-block;
+    margin: 4px;
+}
+
+header a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+header a:hover {
+    background-color: white;
+    color: #0f766e;
+}
+
+/* Ana içerik */
+main {
+    width: 1000px;
+    margin: 30px auto;
+    overflow: hidden; /* float'ları kapsaması için */
+}
+
+/* Sol sütun (dar) */
+.sol-sutun {
+    float: left;
+    width: 290px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    border-top: 6px solid #14b8a6;
+}
+
+.sol-sutun img {
+    display: block;
+    width: 160px;
+    height: 160px;
+    margin: 0px auto;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #ccfbf1;
+    background-color: #e2e8f0;
+}
+
+.sol-sutun h2 {
+    margin: 12px 0px 0px 0px;
+    font-size: 22px;
+    color: #0f172a;
+}
+
+.sol-sutun .unvan {
+    display: inline-block;
+    margin: 6px 0px 12px 0px;
+    padding: 2px 12px;
+    font-size: 13px;
+    color: #0f766e;
+    background-color: #ccfbf1;
+    border-radius: 20px;
+}
+
+.sol-sutun .ozet {
+    font-size: 15px;
+    color: #64748b;
+}
+
+.sol-sutun table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    text-align: left;
+}
+
+.sol-sutun th,
+.sol-sutun td {
+    padding: 8px 0px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.sol-sutun th {
+    color: #0f766e;
+    width: 70px;
+}
+
+/* Sağ sütun (geniş) */
+.sag-sutun {
+    float: right;
+    width: 685px;
+}
+
+.sag-sutun section {
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.06);
+    padding: 20px 25px;
+    margin-bottom: 20px;
+}
+
+.sag-sutun section:last-child {
+    margin-bottom: 0px;
+}
+
+.sag-sutun h2 {
+    margin: 0px 0px 12px 0px;
+    font-size: 21px;
+    color: #0f172a;
+    border-left: 5px solid #14b8a6;
+    padding-left: 10px;
+}
+
+.sag-sutun p {
+    margin: 0px 0px 10px 0px;
+}
+
+.sag-sutun ul {
+    margin: 0px;
+    padding-left: 20px;
+}
+
+/* Kartlar (float ile yan yana) */
+.kartlar {
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.hobi-kart,
+.afis-kart {
+    float: left;
+    text-align: center;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.hobi-kart:hover,
+.afis-kart:hover {
+    transform: translateY(-4px);
+    box-shadow: 0px 8px 18px rgba(15, 118, 110, 0.18);
+}
+
+.kartlar h3 {
+    margin: 8px 0px 2px 0px;
+    font-size: 15px;
+    color: #0f172a;
+}
+
+.sag-sutun .kartlar p {
+    margin: 0px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Hobi kartları: satırda 2 tane */
+.hobi-kart {
+    width: 49%;
+    margin-right: 2%;
+    margin-bottom: 12px;
+    padding: 15px;
+}
+
+.hobi-kart:nth-child(2n) {
+    margin-right: 0px;
+}
+
+.hobi-kart img {
+    display: block;
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 8px;
+}
+
+/* Film ve kitap kartları: satırda 4 tane */
+.afis-kart {
+    width: 23.5%;
+    margin-right: 2%;
+    padding: 8px 8px 12px 8px;
+}
+
+.afis-kart:nth-child(4n) {
+    margin-right: 0px;
+}
+
+/* Başlıklar 2 satıra kadar aynı yer kaplasın, kartlar eşit boyda olsun */
+.afis-kart h3 {
+    font-size: 14px;
+    line-height: 1.3;
+    height: 36px;
+}
+
+.afis-kart img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Suits için sadece logo var, kesilmeden ortada dursun */
+.afis-kart img.logo {
+    object-fit: contain;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+}
+
+/* Alt bilgi */
+footer {
+    clear: both;
+    text-align: center;
+    background-color: #0f172a;
+    color: #cbd5e1;
+    padding: 15px;
+}
+
+footer p {
+    margin: 0px;
+}
